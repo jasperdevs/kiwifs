@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.19.2](https://github.com/kiwifs/kiwifs/compare/v0.19.1...v0.19.2) (2026-05-19)
+
+
+### Features
+
+* Airbyte Cloud API support + phase-1 source registry cleanup ([7a95eaf](https://github.com/kiwifs/kiwifs/commit/7a95eaf648eebddfa505fb25b6e2081a1668011d))
+* auto-sync for live data sources ([cfb05b1](https://github.com/kiwifs/kiwifs/commit/cfb05b1c5f99dc21a26a3a57a7f7b7dbaceb6815))
+* explode RTDB key/value records into individual documents ([2e8c5c9](https://github.com/kiwifs/kiwifs/commit/2e8c5c931853b8b038263b2259e2f7832c295827))
+* proper dialog UI for data sources panel ([b9abd4b](https://github.com/kiwifs/kiwifs/commit/b9abd4ba693bab1a94e732cab286e4d74409eac4))
+
+
+### Bug Fixes
+
+* add airbyte fields to previewRequest for Airbyte source imports ([905d0f4](https://github.com/kiwifs/kiwifs/commit/905d0f4832d28caa97fdfdb43d42beaf4db2296f))
+* make airbyte config temp files world-readable for docker mounts ([ebd82d0](https://github.com/kiwifs/kiwifs/commit/ebd82d0304460dfdb374dd5522f3840d6de9d05e))
+* move firestore to native backend, add FirestoreForm UI ([c251539](https://github.com/kiwifs/kiwifs/commit/c2515390f9a46440349c9e3b22fe492bb4d6150c))
+* **tests:** update registry tests to match phase-1 source changes ([06a2532](https://github.com/kiwifs/kiwifs/commit/06a253296714e58e2237a97789d9270b85053253))
+* UI bugs in import wizard ([d189f58](https://github.com/kiwifs/kiwifs/commit/d189f588a16a756c1237fbd15c6e64fde4a7995f))
+* update test assertion for new markdown table format ([e19ff38](https://github.com/kiwifs/kiwifs/commit/e19ff3826707494aec4d500d61fb225269c02f2f))
+
 ## [0.19.1](https://github.com/kiwifs/kiwifs/compare/v0.19.0...v0.19.1) (2026-05-18)
 
 
